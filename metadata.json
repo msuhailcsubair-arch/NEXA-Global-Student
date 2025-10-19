@@ -1,0 +1,5 @@
+{
+  "name": "Global Student",
+  "description": "A personal portal for students to log in and view their academic progress, documents, achievements, and other personal information.",
+  "requestFramePermissions": []
+}
